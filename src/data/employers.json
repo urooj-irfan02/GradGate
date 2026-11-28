@@ -1,0 +1,30 @@
+[
+  {
+    "id": "emp-1",
+    "userId": "user-emp-1",
+    "contactName": "Ali Raza",
+    "email": "ali@gradgate.demo",
+    "companyName": "Kestrel Labs",
+    "industry": "Fintech & Developer Tools",
+    "companySize": "25-60 employees",
+    "location": "Lahore / Remote",
+    "website": "https://kestrellabs.io",
+    "hiringNeeds": "Looking for mentor-verified frontend engineers and product designers ready to ship customer-facing billing flows and internal dashboards with guidance from our senior team.",
+    "mentorshipCommitment": "Every junior hire pairs with a staff engineer for weekly code reviews and a 90-day onboarding roadmap.",
+    "isSetupComplete": true
+  },
+  {
+    "id": "emp-2",
+    "userId": "user-emp-2",
+    "contactName": "Nadia Qureshi",
+    "email": "nadia@gradgate.demo",
+    "companyName": "Verve Commerce",
+    "industry": "E-Commerce Infrastructure",
+    "companySize": "60-150 employees",
+    "location": "Karachi / Remote",
+    "website": "https://vervecommerce.com",
+    "hiringNeeds": "Hiring entry-level UI/UX designers and paid task contributors to audit checkout accessibility and modernize our React component library.",
+    "mentorshipCommitment": "Structured design critiques twice weekly and clear deliverable scopes for all paid tasks.",
+    "isSetupComplete": true
+  }
+]

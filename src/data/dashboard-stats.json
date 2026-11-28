@@ -1,0 +1,22 @@
+{
+  "platformMetrics": {
+    "verifiedGraduates": 148,
+    "activeMentors": 42,
+    "paidOpportunities": 64,
+    "avgReviewTurnaroundHours": 26,
+    "medianTimeToFirstInterviewDays": 6
+  },
+  "monthlyVerifications": [
+    { "month": "Jul", "submissions": 24, "verified": 18, "hires": 7 },
+    { "month": "Aug", "submissions": 31, "verified": 25, "hires": 11 },
+    { "month": "Sep", "submissions": 42, "verified": 34, "hires": 15 },
+    { "month": "Oct", "submissions": 56, "verified": 46, "hires": 21 },
+    { "month": "Nov", "submissions": 68, "verified": 55, "hires": 27 }
+  ],
+  "scoreDistribution": [
+    { "band": "90-100", "count": 38 },
+    { "band": "80-89", "count": 64 },
+    { "band": "70-79", "count": 34 },
+    { "band": "Needs Revision", "count": 12 }
+  ]
+}

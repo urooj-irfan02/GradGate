@@ -1,0 +1,38 @@
+[
+  {
+    "id": "app-1",
+    "opportunityId": "opp-1",
+    "graduateId": "grad-2",
+    "status": "Shortlisted",
+    "appliedAt": "2026-11-21T10:00:00Z",
+    "updatedAt": "2026-11-24T11:30:00Z",
+    "note": "Applied with LedgerPulse verified profile."
+  },
+  {
+    "id": "app-2",
+    "opportunityId": "opp-1",
+    "graduateId": "grad-1",
+    "status": "Applied",
+    "appliedAt": "2026-11-23T14:15:00Z",
+    "updatedAt": "2026-11-23T14:15:00Z",
+    "note": "Applied with NoorPay Checkout Accessibility verified profile."
+  },
+  {
+    "id": "app-3",
+    "opportunityId": "opp-2",
+    "graduateId": "grad-3",
+    "status": "Applied",
+    "appliedAt": "2026-11-24T09:20:00Z",
+    "updatedAt": "2026-11-24T09:20:00Z",
+    "note": "Applied with Dastak UX verified profile."
+  },
+  {
+    "id": "app-4",
+    "opportunityId": "opp-5",
+    "graduateId": "grad-4",
+    "status": "Shortlisted",
+    "appliedAt": "2026-11-25T16:45:00Z",
+    "updatedAt": "2026-11-26T10:00:00Z",
+    "note": "Applied with RelayQueue verified profile."
+  }
+]

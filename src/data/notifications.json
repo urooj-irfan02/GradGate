@@ -1,0 +1,42 @@
+[
+  {
+    "id": "notif-1",
+    "userId": "user-grad-1",
+    "title": "Mentor review completed",
+    "message": "Saif Mansoor reviewed NoorPay Checkout Accessibility & Flow Redesign with a Readiness Score of 88/100.",
+    "type": "success",
+    "read": false,
+    "createdAt": "2026-11-22T15:31:00Z",
+    "targetScreen": "graduate-feedback"
+  },
+  {
+    "id": "notif-2",
+    "userId": "user-grad-1",
+    "title": "Project picked up for review",
+    "message": "Saif Mansoor is reviewing Katha Component Library & Token Workbench. Expected feedback within 48 hours.",
+    "type": "info",
+    "read": true,
+    "createdAt": "2026-11-27T10:05:00Z",
+    "targetScreen": "graduate-status"
+  },
+  {
+    "id": "notif-3",
+    "userId": "user-mentor-1",
+    "title": "2 projects in your review queue",
+    "message": "Katha Component Library (Yusra Tariq) and Markaz Inventory Tracker (Sanaullah Khan) await structured review.",
+    "type": "warning",
+    "read": false,
+    "createdAt": "2026-11-27T18:35:00Z",
+    "targetScreen": "mentor-dashboard"
+  },
+  {
+    "id": "notif-4",
+    "userId": "user-emp-1",
+    "title": "New verified applicant",
+    "message": "Yusra Tariq (Readiness Score 88) applied to Junior Frontend Engineer (Design Systems).",
+    "type": "success",
+    "read": false,
+    "createdAt": "2026-11-23T14:16:00Z",
+    "targetScreen": "employer-dashboard"
+  }
+]

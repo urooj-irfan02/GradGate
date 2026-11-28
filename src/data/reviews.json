@@ -1,0 +1,78 @@
+[
+  {
+    "id": "rev-1",
+    "projectId": "proj-1",
+    "graduateId": "grad-1",
+    "mentorId": "mentor-1",
+    "readinessScore": 88,
+    "rubric": {
+      "craftAndExecution": 91,
+      "problemSolving": 87,
+      "productionReadiness": 84,
+      "communication": 90
+    },
+    "strengths": "Exceptional keyboard focus management across the three-step checkout stepper. Error summary links jump directly to invalid inputs, and visual hierarchy keeps fees legible on 375px screens.",
+    "improvements": "Add optimistic loading state handling if the payment intent API stalls past 4 seconds, and document your Playwright accessibility checks in the repository README.",
+    "nextStep": "Publish your verified profile to unlock paid frontend and product design roles, or push the timeout retry fix to reach 92+.",
+    "recommendToEmployers": true,
+    "endorsementQuote": "Yusra ships cleaner accessible React forms than many mid-level applicants I interview. Ready for a junior product engineering team today.",
+    "createdAt": "2026-11-22T15:30:00Z"
+  },
+  {
+    "id": "rev-2",
+    "projectId": "proj-3",
+    "graduateId": "grad-2",
+    "mentorId": "mentor-1",
+    "readinessScore": 93,
+    "rubric": {
+      "craftAndExecution": 94,
+      "problemSolving": 95,
+      "productionReadiness": 92,
+      "communication": 91
+    },
+    "strengths": "Idempotency keys and database transaction boundaries are implemented cleanly. Schema migrations and edge-case unit tests cover duplicate webhook replays thoroughly.",
+    "improvements": "Split the 320-line invoice controller into smaller domain services and add rate-limiting headers on the public export endpoint.",
+    "nextStep": "Ready for immediate entry-level full-stack placement.",
+    "recommendToEmployers": true,
+    "endorsementQuote": "Strong TypeScript rigor and genuine understanding of transactional reliability.",
+    "createdAt": "2026-11-18T11:20:00Z"
+  },
+  {
+    "id": "rev-3",
+    "projectId": "proj-4",
+    "graduateId": "grad-3",
+    "mentorId": "mentor-2",
+    "readinessScore": 85,
+    "rubric": {
+      "craftAndExecution": 88,
+      "problemSolving": 86,
+      "productionReadiness": 80,
+      "communication": 86
+    },
+    "strengths": "Grounded user research with real commuter transcripts. Component spacing, typography scale, and low-contrast outdoor legibility choices show mature product judgment.",
+    "improvements": "Include responsive desktop breakpoints for transit operations dispatchers and annotate motion durations for engineers.",
+    "nextStep": "Publish profile and target product design roles with design-system mentorship.",
+    "recommendToEmployers": true,
+    "endorsementQuote": "Amina solves messy real-world constraints without sacrificing craft.",
+    "createdAt": "2026-11-19T18:00:00Z"
+  },
+  {
+    "id": "rev-4",
+    "projectId": "proj-5",
+    "graduateId": "grad-4",
+    "mentorId": "mentor-3",
+    "readinessScore": 90,
+    "rubric": {
+      "craftAndExecution": 91,
+      "problemSolving": 92,
+      "productionReadiness": 90,
+      "communication": 87
+    },
+    "strengths": "Clean Go concurrency patterns, bounded worker pool, and reproducible Docker compose benchmark suite.",
+    "improvements": "Add structured error codes on dead-letter inspection endpoints so frontend dashboards can display actionable retry states.",
+    "nextStep": "Strong fit for junior backend and platform engineering roles.",
+    "recommendToEmployers": true,
+    "endorsementQuote": "Bilal writes observable, failure-aware backend services out of the box.",
+    "createdAt": "2026-11-21T09:45:00Z"
+  }
+]

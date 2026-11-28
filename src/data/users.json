@@ -1,0 +1,92 @@
+[
+  {
+    "id": "user-grad-1",
+    "name": "Yusra Tariq",
+    "email": "yusra@gradgate.demo",
+    "password": "demo-grad-password",
+    "role": "graduate",
+    "avatarInitials": "YT",
+    "createdAt": "2026-10-12T09:00:00Z"
+  },
+  {
+    "id": "user-grad-2",
+    "name": "Hamza Siddiqui",
+    "email": "hamza@gradgate.demo",
+    "password": "demo-grad-password",
+    "role": "graduate",
+    "avatarInitials": "HS",
+    "createdAt": "2026-10-10T11:30:00Z"
+  },
+  {
+    "id": "user-grad-3",
+    "name": "Amina Rehman",
+    "email": "amina@gradgate.demo",
+    "password": "demo-grad-password",
+    "role": "graduate",
+    "avatarInitials": "AR",
+    "createdAt": "2026-10-14T14:20:00Z"
+  },
+  {
+    "id": "user-grad-4",
+    "name": "Bilal Ahmed",
+    "email": "bilal@gradgate.demo",
+    "password": "demo-grad-password",
+    "role": "graduate",
+    "avatarInitials": "BA",
+    "createdAt": "2026-10-15T08:45:00Z"
+  },
+  {
+    "id": "user-grad-5",
+    "name": "Sanaullah Khan",
+    "email": "sanaullah@gradgate.demo",
+    "password": "demo-grad-password",
+    "role": "graduate",
+    "avatarInitials": "SK",
+    "createdAt": "2026-11-24T16:10:00Z"
+  },
+  {
+    "id": "user-mentor-1",
+    "name": "Saif Mansoor",
+    "email": "saif@gradgate.demo",
+    "password": "demo-mentor-password",
+    "role": "mentor",
+    "avatarInitials": "SM",
+    "createdAt": "2026-09-01T10:00:00Z"
+  },
+  {
+    "id": "user-mentor-2",
+    "name": "Zara Malik",
+    "email": "zara@gradgate.demo",
+    "password": "demo-mentor-password",
+    "role": "mentor",
+    "avatarInitials": "ZM",
+    "createdAt": "2026-09-05T12:00:00Z"
+  },
+  {
+    "id": "user-mentor-3",
+    "name": "Omar Farooq",
+    "email": "omar@gradgate.demo",
+    "password": "demo-mentor-password",
+    "role": "mentor",
+    "avatarInitials": "OF",
+    "createdAt": "2026-09-12T15:00:00Z"
+  },
+  {
+    "id": "user-emp-1",
+    "name": "Ali Raza",
+    "email": "ali@gradgate.demo",
+    "password": "demo-employer-password",
+    "role": "employer",
+    "avatarInitials": "AR",
+    "createdAt": "2026-09-20T09:15:00Z"
+  },
+  {
+    "id": "user-emp-2",
+    "name": "Nadia Qureshi",
+    "email": "nadia@gradgate.demo",
+    "password": "demo-employer-password",
+    "role": "employer",
+    "avatarInitials": "NQ",
+    "createdAt": "2026-09-25T13:40:00Z"
+  }
+]
